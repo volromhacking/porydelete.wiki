@@ -8,7 +8,8 @@ than other tilesets. So expect this documentation to be larger. I am trying to a
 
 Here is an example of how the a tileset is defined (`src/data/tilesets/headers.h`): 
 
-```const struct Tileset gTileset_General =
+```
+const struct Tileset gTileset_General =
 {
     .isCompressed = TRUE,
     .isSecondary = FALSE,
@@ -26,5 +27,5 @@ Here is an example of how the a tileset is defined (`src/data/tilesets/headers.h
 `.palettes` = Tells where palettes are located                              \
 `.metatiles` = Tells where `metatiles.bin` is located                       \
 `.metatilesAttributes` = Tells where `metatile_attributes.bin` is located   \
-`.callback` = Animation callback                                            \
+`.callback` = Animation callback                                            
 
