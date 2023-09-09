@@ -17,7 +17,8 @@ Here is an example of how the a tileset is defined (`src/data/tilesets/headers.h
     .metatiles = gMetatiles_General,
     .metatileAttributes = gMetatileAttributes_General,
     .callback = InitTilesetAnim_General,
-};```
+};
+```
 
 `.isCompressed` = *I have no Idea... :/*
 `.isSecondary`  = A boolean, telling if this tileset is a secondary tileset
