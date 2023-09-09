@@ -7,8 +7,8 @@ So here are pages for each feature I addded and what to do when deleting them.
 
 # Pages
 
-**(Deleting map attributes)[https://github.com/Voluptua/porydelete/wikiMap-Attributes]**
+**(Deleting map attributes)[https://github.com/Voluptua/porydelete/wiki/Map-Attributes]**
 
-**(Deleting maps)[https://github.com/Voluptua/porydelete/wikiMaps]**
+**(Deleting maps)[https://github.com/Voluptua/porydelete/wiki/Maps]**
 
-**(Deleting map tilesets)[https://github.com/Voluptua/porydelete/wikiMap-Tilesets]**
+**(Deleting map tilesets)[https://github.com/Voluptua/porydelete/wiki/Map-Tilesets]**
