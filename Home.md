@@ -2,8 +2,8 @@ Welcome to the porydelete wiki!
 
 # Why is there a wiki?
 
-I think it's important to share what I documented. For example, I documented where map-tileset files are located. And more 
-So here are pages for each feature I addded and what to do when deleting them.
+I think it's important to share what I documented. I am probably not the first one for a few
+documentations but I think this will be helpful for others. 
 
 # Pages
 
