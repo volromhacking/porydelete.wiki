@@ -20,11 +20,11 @@ Here is an example of how the a tileset is defined (`src/data/tilesets/headers.h
 };
 ```
 
-`.isCompressed` = *I have no Idea... :/*
-`.isSecondary`  = A boolean, telling if this tileset is a secondary tileset
-`.tiles` = Tells where the tiles are located
-`.palettes` = Tells where palettes are located
-`.metatiles` = Tells where `metatiles.bin` is located
-`.metatilesAttributes` = Tells where `metatile_attributes.bin` is located 
-`.callback` = Animation callback
+`.isCompressed` = *I have no Idea... :/*                                    \
+`.isSecondary`  = A boolean, telling if this tileset is a secondary tileset \
+`.tiles` = Tells where the tiles are located                                \
+`.palettes` = Tells where palettes are located                              \
+`.metatiles` = Tells where `metatiles.bin` is located                       \
+`.metatilesAttributes` = Tells where `metatile_attributes.bin` is located   \
+`.callback` = Animation callback                                            \
 
