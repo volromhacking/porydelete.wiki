@@ -32,6 +32,8 @@ const struct Tileset gTileset_General =
 
 The most important members of the `Tileset` struct are `tiles`, `palettes`, `metatiles`, `metatilesAttributes` and `callback`.  With this information, I was able to locate everything which has to be deleted. The tutorial on how to delete tilesets is split into two parts because `gTileset_General` is defined in a different file than the other tilesets which is pretty interesting. So lets start with how to delete a tileset except `gTileset_General`! If you scroll down even more you will see how to delete `gTileset_General` and its animations as well!
 
+(*Note: After deleting a tileset, you have to replace every usage of gTileset_{DeletedTileset} with a different one, because the tileset is removed from the game. Otherwise, the compiler will fail compiling*)
+
 # Deletion 
 
 ## Any other tileset
