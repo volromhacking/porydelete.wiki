@@ -7,8 +7,6 @@ documentations but I think this will be helpful for others.
 
 # Pages
 
-**[Deleting map attributes](https://github.com/Voluptua/porydelete/wiki/Map-Attributes)**
-
 **[Deleting maps](https://github.com/Voluptua/porydelete/wiki/Maps)**
 
 **[Deleting map tilesets](https://github.com/Voluptua/porydelete/wiki/Map-Tilesets)**
