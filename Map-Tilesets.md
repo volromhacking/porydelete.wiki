@@ -39,7 +39,7 @@ The most important members of the `Tileset` struct are `tiles`, `palettes`, `met
 ## Any other tileset
 
 
-#### Step 1
+### Step 1
 
 In this part we will I will use `gTileset_Petalburg` as a placeholder name just to make things clear.
 
@@ -57,7 +57,7 @@ const struct Tileset gTileset_Petalburg =
 };
 ```
 
-#### Step 2
+### Step 2
 
 In `src/data/tilesets/graphics.h`, remove these two definitions:
 
@@ -85,7 +85,7 @@ const u16 gTilesetPalettes_Petalburg[][16] =
 };
 ```
 
-#### Step 3
+### Step 3
 
 In `src/data/tilesets/metatiles.h`, remove these two defintions as well: 
 
@@ -94,11 +94,11 @@ const u16 gMetatiles_Petalburg[] = INCBIN_U16("data/tilesets/secondary/petalburg
 const u16 gMetatileAttributes_Petalburg[] = INCBIN_U16("data/tilesets/secondary/petalburg/metatile_attributes.bin");;
 ```
 
-#### Step 4
+### Step 4
 
 Remove `/data/tilesets/primary/petalburg` so that all tiles and animations sprites get deleted.
 
-#### Step 5 (only applies to tilesets with animations)
+### Step 5 (only applies to tilesets with animations)
 
 *Note: this step might be different for tileset animations which were manually created. I am following the vanilla animation definition*
 
@@ -128,7 +128,7 @@ Since the Animation Callback for the Petalburg tileset is set to `NULL`, we have
 
 ## gTileset_General
 
-#### Step 1
+### Step 1
 
 Remove tileset struct definition in `src/data/tilesets/headers.h`:
 ```c
@@ -144,7 +144,7 @@ const struct Tileset gTileset_General =
 };
 ```
 
-#### Step 2
+### Step 2
 
 In `src/graphics.h`, remove these two definitions: 
 
@@ -172,7 +172,7 @@ const u16 gTilesetPalettes_General[][16] =
 const u32 gTilesetTiles_General[] = INCBIN_U32("data/tilesets/primary/general/tiles.4bpp.lz");
 ```
 
-#### Step 3
+### Step 3
 
 In `src/data/tilesets/metatiles.h`, remove these two defintions as well: 
 
@@ -181,7 +181,7 @@ const u16 gMetatiles_General[] = INCBIN_U16("data/tilesets/primary/general/metat
 const u16 gMetatileAttributes_General[] = INCBIN_U16("data/tilesets/primary/general/metatile_attributes.bin");
 ```
 
-#### Step 4
+### Step 4
 
 In `include/tilesets.h`, remove the two declarations:
 
@@ -190,11 +190,11 @@ extern const u32 gTilesetTiles_General[];
 extern const u16 gTilesetPalettes_General[][16];
 ```
 
-#### Step 5
+### Step 5
 
 Remove `/data/tilesets/primary/general` so that all tiles and animations sprites get deleted.
 
-#### Step 6 (only applies to tilesets with animations)
+### Step 6 (only applies to tilesets with animations)
 
 *Note: this step might be different for tileset animations which were manually created. I am following the vanilla animation definition*
 
